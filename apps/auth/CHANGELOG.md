@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.10.4](https://github.com/F3-Nation/f3-nation/compare/auth@2.10.3...auth@2.10.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* **api:** restrict Co-Q assignments to event leaders and org editors ([#2273](https://github.com/F3-Nation/f3-nation/issues/2273)) ([d65c5e9](https://github.com/F3-Nation/f3-nation/commit/d65c5e96662af06b5f45fe282a5f944f474cf2a2))
+* **auth,me,region-pages:** align app viewport colors and enable React strict mode ([#2247](https://github.com/F3-Nation/f3-nation/issues/2247)) ([5c9b483](https://github.com/F3-Nation/f3-nation/commit/5c9b483df0ee0603b41fd498307551eff05f1d24))
+* **auth:** read authorization code expiry as UTC ([#2286](https://github.com/F3-Nation/f3-nation/issues/2286)) ([4984814](https://github.com/F3-Nation/f3-nation/commit/49848146d703c1358461f13bb2bf50adca5632b6))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 1.4.0
+    * @acme/db bumped to 0.16.2
+    * @acme/shared bumped to 0.11.1
+    * @acme/ui bumped to 0.3.7
+
 ## [2.10.3](https://github.com/F3-Nation/f3-nation/compare/auth@2.10.2...auth@2.10.3) (2026-12-23)
 
 
